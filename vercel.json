@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "skills_extract.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "skills_extract"
+    }
+  ]
+}
